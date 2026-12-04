@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -24,12 +24,13 @@
       max-width: 860px;
       margin: 0 auto;
       padding: 0 0 4rem;
+      overflow-wrap: anywhere;
     }
     .policy-body h2 {
       font-family: var(--font-display);
       font-size: 1.25rem;
       font-weight: 700;
-      color: var(--brand-primary);
+      color: #93C5FD;
       margin: 2.5rem 0 0.75rem;
       padding-bottom: 0.4rem;
       border-bottom: 1px solid var(--border-color);
@@ -42,44 +43,45 @@
       margin: 1.5rem 0 0.5rem;
     }
     .policy-body p {
-      color: rgba(255,255,255,0.65);
-      font-size: 0.95rem;
-      line-height: 1.85;
+      color: #E2E8F0;
+      font-size: 0.96rem;
+      line-height: 1.75;
       margin-bottom: 1rem;
     }
     .policy-body ul {
-      color: rgba(255,255,255,0.65);
-      font-size: 0.95rem;
-      line-height: 1.85;
-      padding-left: 1.5rem;
+      color: #E2E8F0;
+      font-size: 0.96rem;
+      line-height: 1.75;
+      padding-left: 1.35rem;
       margin-bottom: 1rem;
     }
-    .policy-body ul li { margin-bottom: 0.4rem; }
-    .policy-body a { color: var(--brand-primary); text-decoration: underline; }
+    .policy-body ul li { margin-bottom: 0.45rem; }
+    .policy-body a { color: #93C5FD; text-decoration: underline; }
     .policy-body a:hover { color: #fff; }
     .policy-meta {
       display: flex;
-      gap: 2rem;
+      gap: 1rem;
       flex-wrap: wrap;
       margin-bottom: 2rem;
     }
     .policy-meta-item {
-      background: rgba(255,255,255,0.04);
+      background: rgba(255,255,255,0.05);
       border: 1px solid var(--border-color);
       border-radius: var(--radius-sm);
-      padding: 0.6rem 1.1rem;
-      font-size: 0.82rem;
-      color: rgba(255,255,255,0.5);
+      padding: 0.65rem 1rem;
+      font-size: 0.85rem;
+      color: #E2E8F0;
+      flex: 1 1 150px;
     }
-    .policy-meta-item strong { color: var(--brand-accent); display: block; font-size: 0.72rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 0.2rem; }
+    .policy-meta-item strong { color: #93C5FD; display: block; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 0.2rem; }
     .highlight-box {
-      background: rgba(255,123,84,0.07);
-      border: 1px solid rgba(255,123,84,0.2);
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(96, 165, 250, 0.3);
       border-radius: var(--radius-md);
-      padding: 1.25rem 1.5rem;
+      padding: 1.25rem 1.35rem;
       margin: 1.5rem 0;
     }
-    .highlight-box p { margin: 0; color: rgba(255,255,255,0.8); }
+    .highlight-box p { margin: 0; color: #F1F5F9; }
     .steps-list {
       list-style: none;
       padding: 0;
@@ -91,9 +93,9 @@
       gap: 1rem;
       align-items: flex-start;
       margin-bottom: 1.25rem;
-      color: rgba(255,255,255,0.65);
-      font-size: 0.95rem;
-      line-height: 1.75;
+      color: #E2E8F0;
+      font-size: 0.96rem;
+      line-height: 1.7;
     }
     .steps-list li::before {
       content: counter(steps);
@@ -111,36 +113,40 @@
       flex-shrink: 0;
       margin-top: 2px;
     }
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      margin: 1.25rem 0 1.5rem;
+    }
     .status-table {
       width: 100%;
       border-collapse: collapse;
-      margin: 1.25rem 0 1.5rem;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
     }
     .status-table th {
       text-align: left;
-      padding: 0.7rem 1rem;
-      background: rgba(255,255,255,0.05);
-      color: var(--brand-accent);
+      padding: 0.7rem 0.85rem;
+      background: rgba(255,255,255,0.06);
+      color: #93C5FD;
       font-family: var(--font-display);
-      font-size: 0.75rem;
-      letter-spacing: 1px;
+      font-size: 0.78rem;
+      letter-spacing: 0.8px;
       text-transform: uppercase;
       border-bottom: 1px solid var(--border-color);
     }
     .status-table td {
-      padding: 0.7rem 1rem;
-      color: rgba(255,255,255,0.6);
-      border-bottom: 1px solid rgba(255,255,255,0.05);
+      padding: 0.7rem 0.85rem;
+      color: #E2E8F0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
       vertical-align: top;
     }
     .status-table tr:last-child td { border-bottom: none; }
     .request-card {
       background: var(--bg-card);
-      border: 1px solid rgba(255,123,84,0.3);
+      border: 1px solid rgba(96, 165, 250, 0.35);
       border-radius: var(--radius-lg);
-      padding: 2rem;
-      margin: 2rem 0;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
     }
     .request-card h3 {
       font-family: var(--font-display);
@@ -150,8 +156,18 @@
       margin-bottom: 1rem;
     }
     .request-card p {
-      color: rgba(255,255,255,0.65);
+      color: #E2E8F0;
       margin-bottom: 1.25rem;
+    }
+    @media (max-width: 640px) {
+      .status-table th,
+      .status-table td {
+        padding: 0.6rem 0.55rem;
+        font-size: 0.82rem;
+      }
+      .request-card {
+        padding: 1.25rem;
+      }
     }
   </style>
 </head>
@@ -231,6 +247,7 @@
       <h2>5. Data We May Retain Despite a Deletion Request</h2>
       <p>In certain circumstances, we are required by law to retain specific data even after a deletion request. This includes:</p>
 
+      <div class="table-responsive">
       <table class="status-table">
         <thead>
           <tr>
@@ -257,6 +274,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
 
       <p>Where data must be retained, we will anonymise all personally identifiable details to the greatest extent possible.</p>
 

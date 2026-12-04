@@ -105,24 +105,28 @@
     }
     .service-body {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
       gap: 3.5rem;
       align-items: center;
+    }
+    .service-body > * {
+      min-width: 0;
     }
     .service-left-content {
       display: flex;
       flex-direction: column;
+      min-width: 0;
     }
     .service-left-content p {
-      font-size: 1.05rem;
-      line-height: 1.8;
-      color: rgba(255,255,255,0.75);
+      font-size: 1.02rem;
+      line-height: 1.7;
+      color: #E2E8F0;
       margin-bottom: 1.2rem;
     }
     .service-right-title {
       font-family: var(--font-display);
-      font-size: 1.1rem;
-      color: var(--brand-primary);
+      font-size: 1.05rem;
+      color: #93C5FD;
       margin-top: 1rem;
       margin-bottom: 0.75rem;
       text-transform: uppercase;
@@ -134,10 +138,10 @@
     }
     .service-features-list li {
       position: relative;
-      padding-left: 1.75rem;
+      padding-left: 1.5rem;
       margin-bottom: 0.75rem;
       font-size: 0.95rem;
-      color: rgba(255,255,255,0.7);
+      color: #E2E8F0;
       transition: all var(--transition);
       cursor: default;
     }
@@ -149,7 +153,7 @@
       content: "▸";
       position: absolute;
       left: 0;
-      color: var(--brand-primary);
+      color: var(--brand-accent);
       font-weight: bold;
     }
     .service-visual-container {
@@ -185,21 +189,33 @@
     }
     @media (max-width: 900px) {
       .service-body {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 2rem;
       }
       .service-detail-card {
-        padding: 2rem;
+        padding: 1.5rem;
       }
     }
     @media (max-width: 640px) {
+      .services-detail-grid {
+        gap: 2rem;
+      }
       .service-header {
         flex-direction: column;
         align-items: flex-start;
         gap: 0.75rem;
+        margin-bottom: 1.25rem;
+        padding-bottom: 1rem;
       }
       .service-header h3 {
         font-size: 1.4rem;
+      }
+      .service-detail-card {
+        padding: 0;
+      }
+      .service-left-content .btn {
+        width: 100%;
+        justify-content: center;
       }
     }
   </style>
@@ -220,11 +236,11 @@
     <p class="section-subtitle">From developer upskilling pipelines to enterprise-grade software product releases — we build and guide with veteran expertise.</p>
   </section>
 
-  <section class="floating-section reveal">
+  <section class="floating-section">
     <div class="services-detail-grid">
       
       <!-- Edutech & Training -->
-      <div id="edutech" class="glass-card service-detail-card" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
+      <div id="edutech" class="glass-card service-detail-card reveal" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
         <div class="service-header">
           <div class="service-header-icon">🎓</div>
           <div>
@@ -258,7 +274,7 @@
       <hr style="border: none; border-top: 1px solid var(--border-color); margin: 2rem 0;" />
 
       <!-- Software Development -->
-      <div id="software" class="glass-card service-detail-card" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
+      <div id="software" class="glass-card service-detail-card reveal" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
         <div class="service-header">
           <div class="service-header-icon">💻</div>
           <div>
@@ -292,7 +308,7 @@
       <hr style="border: none; border-top: 1px solid var(--border-color); margin: 2rem 0;" />
 
       <!-- Contract to Hire -->
-      <div id="contract-to-hire" class="glass-card service-detail-card" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
+      <div id="contract-to-hire" class="glass-card service-detail-card reveal" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
         <div class="service-header">
           <div class="service-header-icon">🤝</div>
           <div>
@@ -333,7 +349,7 @@
       <hr style="border: none; border-top: 1px solid var(--border-color); margin: 2rem 0;" />
 
       <!-- Consulting Services -->
-      <div id="consulting" class="glass-card service-detail-card" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
+      <div id="consulting" class="glass-card service-detail-card reveal" style="border:none !important; background:transparent !important; box-shadow:none !important; padding:0;">
         <div class="service-header">
           <div class="service-header-icon">⚙️</div>
           <div>
